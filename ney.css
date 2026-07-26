@@ -1,0 +1,98 @@
+img{
+   height:110px;
+   width:100px;
+   display: block;
+   margin-left: 48%;
+   
+   
+}
+h1,h3{
+   color: rgb(70, 243, 27);
+   text-align: center;
+   text-shadow: 5px 5px 15px;
+}
+#login{
+ color: white;
+   display: flex ;
+   display: block;
+   justify-content:space-evenly;
+   border-radius: 25px;
+  
+   box-shadow: 5px 5px 100px;
+ flex-direction: column;
+   width: 300px;
+   height: 250px;
+   align-items: center;
+   gap: 10px;
+   margin-top: 28px;
+}
+.overall{
+ display: flex;
+ height: 400px;
+ justify-content: center;
+ align-items: center;
+
+ 
+}
+button:hover{
+   background-color: rgb(64, 255, 0);
+   
+
+}
+button{
+   display:inline;
+   gap: 200px;
+   padding-left: 30px;
+   background-color: rgb(7, 54, 243);
+   color: white;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+   margin-left: 35%;
+   margin-top: 22px;
+}
+input{
+   margin-left: 50px;
+   display: inline-block;
+  margin-top: 28px;
+  height: 25px;  
+   
+   
+}
+body{
+   background-image: url(https://thumbs.dreamstime.com/b/futuristic-neon-blue-circuit-board-background-glowing-lines-digital-elements-dark-backdrop-concept-cyberspace-d-377543613.jpg);
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+  animation: moveBox 2s infinite;
+  
+}
+
+@keyframes moveBox {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(200px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+#transparent-  {
+  width: 200px;
+  height: 300px;
+  border: 1px solid transparent;
+  box-shadow: 5px 5px 15px white;
+  
+}
+.container {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  gap: 20px;           
+ padding: 30px;
+}
+
